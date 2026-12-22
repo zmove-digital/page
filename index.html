@@ -682,7 +682,7 @@
 
         .footer-grid {
             display: grid;
-            grid-template-columns: 2fr repeat(3, 1fr);
+            grid-template-columns: 2fr 1fr 1fr;
             gap: 3rem;
             margin-bottom: 3rem;
         }
@@ -716,30 +716,17 @@
             color: var(--accent-primary);
         }
 
-        .footer-social {
-            display: flex;
-            gap: 1rem;
-            margin-top: 1.5rem;
+        .footer-cta h4 {
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
         }
 
-        .footer-social a {
-            width: 40px;
-            height: 40px;
-            border-radius: var(--radius-md);
-            background: var(--bg-tertiary);
-            border: 1px solid var(--card-border);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--fg-secondary);
-            transition: var(--transition-base);
-        }
-
-        .footer-social a:hover {
-            background: var(--gradient-accent);
-            border-color: transparent;
-            color: var(--bg-primary);
-            transform: translateY(-2px);
+        .footer-cta p {
+            color: var(--fg-muted);
+            font-size: 0.9375rem;
+            line-height: 1.6;
+            margin-bottom: 1.25rem;
+            max-width: 28ch;
         }
 
         .footer-bottom {
@@ -756,20 +743,6 @@
             color: var(--fg-muted);
             font-size: 0.875rem;
         }
-
-        .footer-legal {
-            display: flex;
-            gap: 2rem;
-        }
-
-        .footer-legal a {
-            color: var(--fg-muted);
-            text-decoration: none;
-            font-size: 0.875rem;
-            transition: var(--transition-fast);
-        }
-
-        .footer-legal a:hover { color: var(--accent-primary); }
 
         /* ===== WHATSAPP FLOAT ===== */
         .whatsapp-float {
@@ -914,7 +887,8 @@
             .stats-grid { grid-template-columns: 1fr; }
             .footer-grid { grid-template-columns: 1fr; text-align: center; }
             .footer-brand p { max-width: none; }
-            .footer-social { justify-content: center; }
+            .footer-cta { display: flex; flex-direction: column; align-items: center; }
+            .footer-cta p { max-width: none; }
             .footer-bottom { flex-direction: column; text-align: center; }
             .cta-card { padding: 3rem 1.5rem; }
             .cookie-banner { padding: 1rem; }
@@ -1153,11 +1127,6 @@
                         <span class="logo-text">ZMOVE DIGITAL</span>
                     </a>
                     <p>Landing pages profissionais para pequenas empresas que querem independência digital. Seu domínio, suas regras, seu crescimento.</p>
-                    <div class="footer-social">
-                        <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-                        <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-                        <a href="#" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"></path><polygon points="10 15 15 12 10 9"></polygon></svg></a>
-                    </div>
                 </div>
                 <nav class="footer-links" aria-label="Serviços">
                     <h4>Serviços</h4>
@@ -1170,31 +1139,17 @@
                         <li><a href="#servicos">Manutenção & Segurança</a></li>
                     </ul>
                 </nav>
-                <nav class="footer-links" aria-label="Empresa">
-                    <h4>Empresa</h4>
-                    <ul>
-                        <li><a href="#">Blog & Insights</a></li>
-                        <li><a href="#">Parceiros</a></li>
-                        <li><a href="#">Carreiras</a></li>
-                    </ul>
-                </nav>
-                <nav class="footer-links" aria-label="Legal">
-                    <h4>Legal</h4>
-                    <ul>
-                        <li><a href="#">Política de Privacidade</a></li>
-                        <li><a href="#">Termos de Uso</a></li>
-                        <li><a href="#">Contrato de Serviços</a></li>
-                        <li><a href="#">LGPD & Dados</a></li>
-                    </ul>
-                </nav>
+                <div class="footer-cta">
+                    <h4>Fale com a gente</h4>
+                    <p>Tire suas dúvidas e solicite seu orçamento direto pelo WhatsApp.</p>
+                    <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Falar no WhatsApp
+                    </a>
+                </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 ZMOVE DIGITAL. Todos os direitos reservados. CNPJ: 00.000.000/0001-00</p>
-                <div class="footer-legal">
-                    <a href="#">Política de Privacidade</a>
-                    <a href="#">Termos de Uso</a>
-                    <a href="#">Cookies</a>
-                </div>
+                <p>&copy; 2025 ZMOVE DIGITAL. Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
