@@ -322,8 +322,8 @@
         }
 
         .hero-title {
-            font-size: clamp(2.125rem, 4.2vw, 3.375rem);
-            line-height: 1.14;
+            font-size: clamp(2rem, 3.6vw, 3rem);
+            line-height: 1.16;
             letter-spacing: -0.02em;
             margin-bottom: 1.5rem;
         }
@@ -389,9 +389,9 @@
 
         .hero-image {
             display: block;
-            width: min(100%, 520px, calc((100vh - var(--header-height) - 4rem) * 2 / 3));
+            width: min(100%, 520px, calc(100vh - var(--header-height) - 4rem));
             height: auto;
-            aspect-ratio: 2 / 3;
+            aspect-ratio: 1 / 1;
             object-fit: contain;
             transition: var(--transition-slow);
         }
@@ -960,7 +960,7 @@
     <!-- ===== HERO SECTION ===== -->
     <section class="hero" aria-labelledby="hero-title">
         <div class="hero-video" aria-hidden="true">
-            <video autoplay muted loop playsinline poster="public/images/front-woman.png">
+            <video autoplay muted loop playsinline poster="public/images/hero-rafinha-zmove.webp">
                 <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-technology-background-27251-large.mp4" type="video/mp4">
             </video>
         </div>
@@ -983,7 +983,7 @@
                 </div>
                 <div class="hero-visual">
                     <div class="hero-image-wrapper">
-                        <img src="public/images/front-woman.png" alt="Especialista ZMOVE DIGITAL apresentando landing page no notebook" class="hero-image" loading="eager">
+                        <img src="public/images/hero-rafinha-zmove.webp" alt="Imagem de destaque da ZMOVE DIGITAL" class="hero-image" loading="eager" width="1000" height="1000">
                     </div>
                 </div>
             </div>
