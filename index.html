@@ -168,10 +168,7 @@
             font-size: 1.125rem;
             font-weight: 700;
             letter-spacing: -0.02em;
-            background: var(--gradient-text);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: var(--fg-primary);
         }
 
         .nav-links {
@@ -221,10 +218,10 @@
             align-items: center;
             justify-content: center;
             gap: 0.5rem;
-            padding: 0.875rem 2rem;
+            padding: 0.75rem 1.5rem;
             border-radius: var(--radius-md);
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.9375rem;
+            font-size: 0.875rem;
             font-weight: 600;
             text-decoration: none;
             border: none;
@@ -357,6 +354,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            max-height: calc(100vh - var(--header-height) - 4rem);
         }
 
         .hero-image-wrapper {
@@ -367,6 +365,8 @@
                 0 0 0 1px var(--card-border),
                 0 30px 60px rgba(0, 0, 0, 0.4),
                 var(--shadow-glow);
+            max-width: 100%;
+            max-height: 100%;
         }
 
         .hero-image-wrapper::before {
@@ -444,103 +444,6 @@
             max-height: 40px;
             max-width: 140px;
             stroke: var(--fg-secondary);
-        }
-
-        /* ===== CASES SECTION ===== */
-        .cases {
-            background: var(--bg-primary);
-        }
-
-        .cases-header {
-            text-align: center;
-            max-width: 700px;
-            margin: 0 auto 4rem;
-        }
-
-        .cases-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .case-card {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: var(--radius-xl);
-            overflow: hidden;
-            backdrop-filter: blur(20px);
-            transition: var(--transition-base);
-        }
-
-        .case-card:hover {
-            border-color: var(--accent-primary);
-            transform: translateY(-4px);
-            box-shadow: var(--shadow-card), var(--shadow-glow);
-        }
-
-        .case-image {
-            aspect-ratio: 16/10;
-            overflow: hidden;
-            background: var(--bg-tertiary);
-        }
-
-        .case-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: var(--transition-slow);
-        }
-
-        .case-card:hover .case-image img {
-            transform: scale(1.05);
-        }
-
-        .case-content {
-            padding: 1.75rem;
-        }
-
-        .case-client {
-            font-size: 0.8125rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--accent-primary);
-            margin-bottom: 0.5rem;
-        }
-
-        .case-title {
-            font-size: 1.25rem;
-            margin-bottom: 0.75rem;
-            line-height: 1.3;
-        }
-
-        .case-desc {
-            color: var(--fg-secondary);
-            font-size: 0.9375rem;
-            line-height: 1.6;
-            margin-bottom: 1.25rem;
-        }
-
-        .case-metric {
-            display: flex;
-            align-items: baseline;
-            gap: 0.5rem;
-        }
-
-        .metric-value {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 2rem;
-            font-weight: 700;
-            background: var(--gradient-text);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            line-height: 1;
-        }
-
-        .metric-label {
-            font-size: 0.875rem;
-            color: var(--fg-muted);
         }
 
         /* ===== SERVICES CAROUSEL ===== */
@@ -972,7 +875,6 @@
             .hero-content { order: 2; }
             .hero-visual { order: 1; }
             .hero-actions { justify-content: center; }
-            .cases-grid { grid-template-columns: repeat(2, 1fr); }
             .stats-grid { grid-template-columns: repeat(2, 1fr); }
             .footer-grid { grid-template-columns: repeat(2, 1fr); }
             .service-card { flex: 0 0 300px; }
@@ -1008,7 +910,6 @@
             .mobile-menu-btn.open span:nth-child(2) { opacity: 0; }
             .mobile-menu-btn.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
 
-            .cases-grid { grid-template-columns: 1fr; }
             .stats-grid { grid-template-columns: 1fr; }
             .footer-grid { grid-template-columns: 1fr; text-align: center; }
             .footer-brand p { max-width: none; }
@@ -1038,7 +939,6 @@
                     <span class="logo-text">ZMOVE DIGITAL</span>
                 </a>
                 <ul class="nav-links" id="navLinks">
-                    <li><a href="#cases">Cases</a></li>
                     <li><a href="#servicos">Serviços</a></li>
                     <li><a href="#contato" class="btn btn-secondary">Falar com Especialista</a></li>
                 </ul>
@@ -1076,7 +976,6 @@
                             Solicitar Orçamento
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                         </a>
-                        <a href="#cases" class="btn btn-secondary btn-lg">Ver Cases</a>
                     </div>
                 </div>
                 <div class="hero-visual">
@@ -1110,103 +1009,6 @@
                 <div class="logo-item" role="listitem"><svg viewBox="0 0 120 40" fill="none"><text x="60" y="28" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="currentColor">EMPRESA F</text></svg></div>
                 <div class="logo-item" role="listitem"><svg viewBox="0 0 120 40" fill="none"><text x="60" y="28" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="currentColor">EMPRESA G</text></svg></div>
                 <div class="logo-item" role="listitem"><svg viewBox="0 0 120 40" fill="none"><text x="60" y="28" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="currentColor">EMPRESA H</text></svg></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== CASES SECTION ===== -->
-    <section id="cases" class="cases" aria-labelledby="cases-title">
-        <div class="container">
-            <header class="cases-header">
-                <span class="section-tag">Cases de Sucesso</span>
-                <h2 id="cases-title" class="section-title">Estratégias digitais que se transformam em <span class="gradient-text">resultados reais</span></h2>
-                <p class="section-description">Conheça projetos que ajudaram pequenas empresas a ampliar sua presença digital, atrair novos clientes e gerar oportunidades de negócio através do próprio domínio.</p>
-            </header>
-            <div class="cases-grid">
-                <article class="case-card">
-                    <div class="case-image">
-                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=375&fit=crop" alt="Landing page para consultoria financeira" loading="lazy">
-                    </div>
-                    <div class="case-content">
-                        <span class="case-client">Consultoria Financeira • BH</span>
-                        <h3 class="case-title">Landing Page + SEO Local</h3>
-                        <p class="case-desc">Perfil no Instagram derrubado 3x por denúncias. Migramos para domínio próprio com SEO local. Hoje ranqueia na 1ª página para 47 palavras-chave.</p>
-                        <div class="case-metric">
-                            <span class="metric-value">+340%</span>
-                            <span class="metric-label">tráfego orgânico em 6 meses</span>
-                        </div>
-                    </div>
-                </article>
-                <article class="case-card">
-                    <div class="case-image">
-                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=375&fit=crop" alt="Landing page para clínica de estética" loading="lazy">
-                    </div>
-                    <div class="case-content">
-                        <span class="case-client">Clínica de Estética • SP</span>
-                        <h3 class="case-title">Landing Page de Vendas + CRO</h3>
-                        <p class="case-desc">Gastava R$ 8k/mês em tráfego pro Instagram com alcance caindo. Nova landing otimizada reduziu CAC e aumentou conversão direta no WhatsApp.</p>
-                        <div class="case-metric">
-                            <span class="metric-value">60%</span>
-                            <span class="metric-label">menos gasto com ads</span>
-                        </div>
-                    </div>
-                </article>
-                <article class="case-card">
-                    <div class="case-image">
-                        <img src="https://images.unsplash.com/photo-1501504905252-473c87e0a51b?w=600&h=375&fit=crop" alt="Landing page para escola de idiomas" loading="lazy">
-                    </div>
-                    <div class="case-content">
-                        <span class="case-client">Escola de Idiomas • Curitiba</span>
-                        <h3 class="case-title">Migração de Redes + Lead Magnet</h3>
-                        <p class="case-desc">45k seguidores no Insta, mas 60% eram bots. Limpeza de base, migração de leads reais para domínio próprio + automação de nutrição.</p>
-                        <div class="case-metric">
-                            <span class="metric-value">12%</span>
-                            <span class="metric-label">conversão tráfego orgânico</span>
-                        </div>
-                    </div>
-                </article>
-                <article class="case-card">
-                    <div class="case-image">
-                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=375&fit=crop" alt="Landing page para arquiteta" loading="lazy">
-                    </div>
-                    <div class="case-content">
-                        <span class="case-client">Arquiteta • Porto Alegre</span>
-                        <h3 class="case-title">Landing Page Portfolio + SEO</h3>
-                        <p class="case-desc">Site antigo não convertia. Nova landing com cases visuais, depoimentos em vídeo e schema markup. Fechou 2 contratos de R$ 15k na primeira semana.</p>
-                        <div class="case-metric">
-                            <span class="metric-value">3x</span>
-                            <span class="metric-label">mais conversões que site anterior</span>
-                        </div>
-                    </div>
-                </article>
-                <article class="case-card">
-                    <div class="case-image">
-                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=375&fit=crop" alt="Landing page para construtora" loading="lazy">
-                    </div>
-                    <div class="case-content">
-                        <span class="case-client">Construtora • Goiânia</span>
-                        <h3 class="case-title">Landing Page + Integração WhatsApp</h3>
-                        <p class="case-desc">Medo de perder WhatsApp Business era o bloqueio. Integração nativa: formulário cai direto no WhatsApp com tag de origem. Nutrição automatizada.</p>
-                        <div class="case-metric">
-                            <span class="metric-value">2</span>
-                            <span class="metric-label">contratos R$ 15k na 1ª semana</span>
-                        </div>
-                    </div>
-                </article>
-                <article class="case-card">
-                    <div class="case-image">
-                        <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=600&h=375&fit=crop" alt="Landing page para confeitaria" loading="lazy">
-                    </div>
-                    <div class="case-content">
-                        <span class="case-client">Confeitaria • Campinas</span>
-                        <h3 class="case-title">SEO Local + Domínio Próprio</h3>
-                        <p class="case-desc">Não entende de tecnologia, só de bolos. Domínio registrado no nome dela, acesso total. Hoje aparece no Google para 'bolo decorado [cidade]'.</p>
-                        <div class="case-metric">
-                            <span class="metric-value">1º</span>
-                            <span class="metric-label">lugar no Maps da região</span>
-                        </div>
-                    </div>
-                </article>
             </div>
         </div>
     </section>
@@ -1371,7 +1173,6 @@
                 <nav class="footer-links" aria-label="Empresa">
                     <h4>Empresa</h4>
                     <ul>
-                        <li><a href="#cases">Cases de Sucesso</a></li>
                         <li><a href="#">Blog & Insights</a></li>
                         <li><a href="#">Parceiros</a></li>
                         <li><a href="#">Carreiras</a></li>
