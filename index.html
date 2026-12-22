@@ -1107,7 +1107,7 @@
         <div class="container">
             <div class="stats-grid">
                 <div class="stat-item">
-                    <div class="stat-number" data-count="150">0</div>
+                    <div class="stat-number" data-count="130" data-suffix="+">0</div>
                     <div class="stat-label">Projetos Entregues</div>
                 </div>
                 <div class="stat-item">
@@ -1252,11 +1252,12 @@
         // ===== COUNTER ANIMATION (STATS) =====
         const animateCounter = (el, target) => {
             const duration = 2000;
+            const suffix = el.dataset.suffix || '';
             const start = performance.now();
             const step = (now) => {
                 const progress = Math.min((now - start) / duration, 1);
                 const eased = 1 - Math.pow(1 - progress, 3);
-                el.textContent = Math.floor(eased * target).toLocaleString('pt-BR');
+                el.textContent = Math.floor(eased * target).toLocaleString('pt-BR') + suffix;
                 if (progress < 1) requestAnimationFrame(step);
             };
             requestAnimationFrame(step);
