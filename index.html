@@ -322,12 +322,15 @@
         }
 
         .hero-title {
-            font-size: clamp(2.5rem, 5.5vw, 4.25rem);
-            line-height: 1.05;
+            font-size: clamp(2.125rem, 4.2vw, 3.375rem);
+            line-height: 1.14;
+            letter-spacing: -0.02em;
             margin-bottom: 1.5rem;
         }
 
         .hero-title .accent {
+            display: block;
+            margin-top: 0.75rem;
             background: var(--gradient-text);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -335,10 +338,10 @@
         }
 
         .hero-subtitle {
-            font-size: clamp(1.125rem, 2.2vw, 1.375rem);
+            font-size: clamp(1rem, 1.5vw, 1.1875rem);
             color: var(--fg-secondary);
-            max-width: 55ch;
-            margin-bottom: 2.5rem;
+            max-width: 56ch;
+            margin-bottom: 2.25rem;
             line-height: 1.7;
         }
 
@@ -922,7 +925,7 @@
         @media (max-width: 480px) {
             :root { --header-height: 70px; }
             .hero { padding-top: 70px; }
-            .hero-title { font-size: 2.25rem; }
+            .hero-title { font-size: 1.75rem; }
             .section-title { font-size: 2rem; }
             .btn { padding: 0.75rem 1.5rem; }
             .btn-lg { padding: 1rem 2rem; }
@@ -965,10 +968,11 @@
             <div class="hero-grid">
                 <div class="hero-content">
                     <h1 id="hero-title" class="hero-title">
-                        Não dependa somente das redes sociais e suas regras e onde a concorrência pode bloquear a sua página, tenha SEU PRÓPRIO local, o seu espaço, tenha uma Landing Page que conecta seu negócio direto com seu cliente.
+                        Não dependa só das redes sociais e de suas regras.
+                        <span class="accent">Tenha uma landing page própria que conecta seu negócio direto ao seu cliente.</span>
                     </h1>
                     <p class="hero-subtitle">
-                        Somos a ZMOVE DIGITAL. Criamos landing pages profissionais para pequenas empresas que querem aparecer no Google e nas redes sociais, converta visitantes em clientes e nunca mais dependa de algoritmos que bloqueiam sua empresa nas redes sociais sem justificativa e até mesmo bloqueia por denúncias de concorrentes.
+                        Somos a ZMOVE DIGITAL. Criamos landing pages profissionais para pequenas empresas que querem aparecer no Google e nas redes sociais, atrair mais visitantes e converter cada um deles em cliente — sem depender de algoritmos que bloqueiam sua empresa sem justificativa ou por denúncias de concorrentes.
                     </p>
                     <div class="hero-actions">
                         <a href="#contato" class="btn btn-primary btn-lg">
