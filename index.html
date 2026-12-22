@@ -386,16 +386,11 @@
 
         .hero-image {
             display: block;
-            width: 100%;
+            width: min(100%, 520px, calc((100vh - var(--header-height) - 4rem) * 2 / 3));
             height: auto;
-            max-width: 520px;
-            aspect-ratio: 3/4;
-            object-fit: cover;
+            aspect-ratio: 2 / 3;
+            object-fit: contain;
             transition: var(--transition-slow);
-        }
-
-        .hero-image-wrapper:hover .hero-image {
-            transform: scale(1.02);
         }
 
         /* ===== LOGOS BAR ===== */
